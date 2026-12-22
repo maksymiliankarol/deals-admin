@@ -1,0 +1,17 @@
+{
+  "name": "deals-admin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "company-add": "node --env-file=.env.production src/index.ts company-add",
+    "company-add:dev": "node --env-file=.env src/index.ts company-add",
+    "company-search": "node --env-file=.env.production src/index.ts company-search",
+    "company-search:dev": "node --env-file=.env src/index.ts company-search",
+    "commands": "node src/index.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
