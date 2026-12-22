@@ -1,3 +1,4 @@
+import { buyAdd } from "./commands/buy-add.ts";
 import { companyAdd } from "./commands/company-add.ts";
 import { companySearch } from "./commands/company-search.ts";
 
@@ -9,6 +10,10 @@ const commands: Record<string, { usage: string; run: (args: string[]) => Promise
   'company-search': {
     usage: '<listing-id>',
     run: companySearch,
+  },
+  'buy-add': {
+    usage: '--content <text> --email <email> --phone <phone> --min <usd> --max <usd>',
+    run: buyAdd,
   },
 }
 

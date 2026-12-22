@@ -34,6 +34,9 @@ pnpm company-add --name "Acme" --email sales@acme.com --description "Used CNC ma
 
 # Find companies matching a buyer listing (by listing ID)
 pnpm company-search 12
+
+# Add buyer listing
+pnpm buy-add --content "Looking for a used 5 axis machiinig center"
 ```
 
 `--website https://acme.com` is optional for `company-add`.

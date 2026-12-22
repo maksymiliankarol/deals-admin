@@ -7,6 +7,8 @@
     "company-add:dev": "node --env-file=.env src/index.ts company-add",
     "company-search": "node --env-file=.env.production src/index.ts company-search",
     "company-search:dev": "node --env-file=.env src/index.ts company-search",
+    "buy-add": "node --env-file=.env.production src/index.ts buy-add",
+    "buy-add:dev": "node --env-file=.env src/index.ts buy-add",
     "commands": "node src/index.ts",
     "typecheck": "tsc"
   },
